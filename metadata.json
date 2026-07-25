@@ -1,0 +1,6 @@
+{
+  "name": "Lumida Dental",
+  "description": "Modern family dental clinic featuring interactive 3D scroll experiences, comprehensive dental services, gentle care, doctor profiles, and online appointment scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
