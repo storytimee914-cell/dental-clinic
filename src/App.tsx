@@ -6,6 +6,7 @@
 import React, { useState, useEffect } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
+import { BeforeAfterGallery } from './components/BeforeAfterGallery';
 import { ServicesSection } from './components/ServicesSection';
 import { BookingSection } from './components/BookingSection';
 import { MapsSection } from './components/MapsSection';
@@ -85,6 +86,9 @@ export default function App() {
           onOpenBooking={handleOpenBookingModal}
           onExploreServices={scrollToServices}
         />
+
+        {/* BEFORE & AFTER SWIPE GALLERY */}
+        <BeforeAfterGallery onOpenBooking={handleOpenBookingModal} />
 
         {/* 2. SERVICES */}
         <ServicesSection

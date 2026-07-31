@@ -1,4 +1,4 @@
-import { DentalService, Doctor, Testimonial, JourneyStep, AnatomicalPart } from '../types';
+import { DentalService, Doctor, Testimonial, JourneyStep, AnatomicalPart, BeforeAfterCase } from '../types';
 
 export const DENTAL_SERVICES: DentalService[] = [
   {
@@ -312,4 +312,56 @@ export const CLINIC_STATS = [
   { value: '16+ Yrs', label: 'Clinical Excellence', sub: 'AIIMS & International trained MDS specialists' },
   { value: '100% Pain-Free', label: 'Laser Tech Guarantee', sub: 'Gentle, modern micro-treatments' }
 ];
+
+export const BEFORE_AFTER_CASES: BeforeAfterCase[] = [
+  {
+    id: 'whitening-1',
+    title: 'Laser Teeth Whitening & Stain Removal',
+    category: 'Cosmetic Whitening',
+    duration: 'Single 45-Min Session',
+    beforeImg: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=900',
+    afterImg: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=900',
+    patientInfo: 'Meera K. • Juhu, Mumbai',
+    resultMetric: 'Lifted 7 Shades Lighter',
+    quote: 'All chai & turmeric stains vanished right before my wedding. The cold laser whitening caused zero sensitivity!',
+    doctorName: 'Dr. Ananya Roy (MDS Cosmetic)'
+  },
+  {
+    id: 'aligners-1',
+    title: '3D Clear Aligners Transformation',
+    category: 'Invisible Aligners',
+    duration: '7 Months Treatment',
+    beforeImg: 'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&q=80&w=900',
+    afterImg: 'https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=900',
+    patientInfo: 'Siddharth M. • Andheri East, Mumbai',
+    resultMetric: 'Perfect Alignment Without Braces',
+    quote: 'As a pilot, I needed a invisible solution. The aligners were super comfortable and completely transformed my smile!',
+    doctorName: 'Dr. Rajesh Verma (MDS Ortho)'
+  },
+  {
+    id: 'veneers-1',
+    title: 'CAD/CAM Porcelain Veneers & Smile Makeover',
+    category: 'Smile Makeover',
+    duration: '2 Appointments',
+    beforeImg: 'https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&q=80&w=900',
+    afterImg: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=900',
+    patientInfo: 'Sunita R. • Powai, Mumbai',
+    resultMetric: '100% Symmetrical Natural Smile',
+    quote: 'Closed my front gap and fixed chipped enamel with ultra-thin porcelain veneers. Looks completely natural!',
+    doctorName: 'Dr. Ananya Roy & Dr. Vikramaditya'
+  },
+  {
+    id: 'implants-1',
+    title: '3D Computer Guided Titanium Implant',
+    category: 'Dental Implants',
+    duration: 'Guided Single Day Placement',
+    beforeImg: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=900',
+    afterImg: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=900',
+    patientInfo: 'Rajesh I. • Hiranandani, Powai',
+    resultMetric: 'Restored Full Bite & Natural Crown',
+    quote: 'Replaced my missing molar painless 3D guided surgery. I can eat dry fruits and sugarcane with complete confidence now.',
+    doctorName: 'Dr. Rajesh Verma (MDS Implantologist)'
+  }
+];
+
 

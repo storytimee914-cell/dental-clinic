@@ -68,3 +68,17 @@ export interface AnatomicalPart {
   healthTip: string;
   color: string;
 }
+
+export interface BeforeAfterCase {
+  id: string;
+  title: string;
+  category: string;
+  duration: string;
+  beforeImg: string;
+  afterImg: string;
+  patientInfo: string;
+  resultMetric: string;
+  quote: string;
+  doctorName: string;
+}
+
